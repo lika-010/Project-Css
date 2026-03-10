@@ -1,0 +1,117 @@
+.e1{
+    color: blue !important;
+}
+
+#title{
+    font-size: 50px;
+}
+
+h2,h3,p{
+    color: red;
+}
+
+h1+p{
+    color: green;
+}
+
+li:nth-child(4){
+    color: green;
+}
+
+div p{
+    color: blue;
+}
+
+div>a{
+    color: red;
+}
+.Sc h1~p{
+    color: yellow;
+}
+[disabled]{
+    background-color: lightgray;
+}
+
+.x1 input[type="text"]{
+    border: 1px solid blue;
+}
+.x2 [class~="btn"]{
+    background-color: green;
+    color: white;
+}
+.x3 [lang|="en"]{
+    color: red;
+}
+.x4 a[href^="https"]{
+    color: greenyellow;
+}
+.x5 img[src$=".jpg"]{
+    border: 2px solid red;
+}
+.x6 [title*="book"]{
+    color: orange;
+}
+.x7 a:link{
+    color: blue;
+}
+.x8 a:visited{
+    color: purple;
+}
+.x9 a:hover{
+    color: rgb(42, 128, 165);
+}
+.x10 a:active{
+    color: rgb(62, 220, 91);
+}
+.x11 input:focus{
+    border: 10px solid orange;
+}
+.x12 p:first-child{
+    color: red;
+}
+.x13 p:last-child{
+    color: yellowgreen;
+}
+li:nth-child(2){
+    color: green;
+}
+.x14 p:not(.skip){
+    color: black;
+}
+.x15 p::first-letter{
+    font-size: 200%;
+    color: red;
+}
+.x16 p::first-line{
+    font-weight: bold;
+}
+.x17 p::before{
+    content: "* ";
+    color: gold;
+}
+.x17 p::after{
+    content: " *";
+    color: gold;
+}
+.x18 p{
+    font-size: 2em;
+    width: 50%;
+    margin: 10px;
+}
+.x18 div{
+    width: 80vw;
+    height: 50vh;
+}
+.x19 p{
+    color: goldenrod;
+    text-align: center;
+}
+.x20 h2{
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+.x21 p{
+    text-indent: 40px;
+    line-height: 1.8;
+    letter-spacing: 2px;
+}
